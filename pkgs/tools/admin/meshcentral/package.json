@@ -113,7 +113,7 @@
     "@sendgrid/mail": "*",
     "jsdom": "22.1.0",
     "esprima": "4.0.1",
-    "html-minifier": "4.0.0",
+    "html-minifier": "5.0.1",
     "@crowdsec/express-bouncer": "0.1.0",
     "archiver-zip-encrypted": "2.0.0",
     "googleapis": "128.0.0",
